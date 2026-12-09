@@ -1,0 +1,4 @@
+the matrix is invertible if the determinant is nonzero and the eigenvalues are nonzero 
+the eigenvalues of a symmetric matrix are always real numbers and the eigenvectors are orthogonal
+if the matrix is orthogonal then the transpose is equal to the inverse of the matrix 
+a stochastic matrix has rows that sum to one and the dominant eigenvalue is equal to one
