@@ -44,8 +44,8 @@ classdef MarkovTextApp < handle
                 'Value', {'Load a .txt file to train the Markov model.'});
         end
 
-        % call [file, path] = uigetfile('*.txt').
-        % handle cancel (if isequal(file, 0), return; end). re-inst. obj.Model,
+        % call [file, path] = uigetfile('*.txt')
+        % handle cancel, re-inst. obj.Model,
         % call trainFromFile(fullfile(path, file)), and update obj.LblStatus.Text
         function onLoadCorpus(obj)
             [file, path] = uigetfile('*.txt', 'Select Training Corpus');
@@ -57,7 +57,7 @@ classdef MarkovTextApp < handle
             obj.LblStatus.FontColor = [0.1 0.6 0.1];
         end
         
-        % if obj.Model.Transitions.Count == 0, show uialert().
+        % if obj.Model.Transitions.Count == 0, show uialert()
         % otherwise call obj.Model.generateText() using EditW1, EditW2, SpinLen
         % and display the result in obj.TxtOutput.Value
         function onGenerate(obj)

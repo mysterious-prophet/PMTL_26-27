@@ -48,8 +48,11 @@ classdef DoublePendulumApp < handle
             
             % right - axes
             obj.Ax = uiaxes(gl);
-            hold(obj.Ax, 'on'); axis(obj.Ax, 'equal'); grid(obj.Ax, 'on');
-            xlim(obj.Ax, [-2.2 2.2]); ylim(obj.Ax, [-2.2 2.2]);
+            hold(obj.Ax, 'on');
+            axis(obj.Ax, 'equal');
+            grid(obj.Ax, 'on');
+            xlim(obj.Ax, [-2.2 2.2]);
+            ylim(obj.Ax, [-2.2 2.2]);
             
             obj.HRod1   = plot(obj.Ax, 0, 0, 'b-o', 'LineWidth', 2, 'MarkerFaceColor', 'b');
             obj.HRod2   = plot(obj.Ax, 0, 0, 'r-o', 'LineWidth', 2, 'MarkerFaceColor', 'r');
@@ -69,7 +72,9 @@ classdef DoublePendulumApp < handle
                 stop(obj.SimTimer);
                 obj.BtnStart.Text = 'Start';
             end
-            m1 = obj.SlM1.Value; m2 = obj.SlM2.Value; eps_th = obj.SlPerturb.Value;
+            m1 = obj.SlM1.Value;
+            m2 = obj.SlM2.Value;
+            eps_th = obj.SlPerturb.Value;
             obj.P1 = DoublePendulum([pi/2, pi/2, 0, 0], 1.0, 1.0, m1, m2);
             obj.P2 = DoublePendulum([pi/2, pi/2 + eps_th, 0, 0], 1.0, 1.0, m1, m2);
             obj.refreshPlot();

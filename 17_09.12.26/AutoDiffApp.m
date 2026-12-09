@@ -21,7 +21,7 @@ classdef AutoDiffApp < handle
             
             % top - plot canvas
             obj.Ax = uiaxes(gl);
-            hold(obj.Ax, 'on'); 
+            hold(obj.Ax, 'on');
             grid(obj.Ax, 'on');
             x_grid = linspace(-5, 5, 300);
             plot(obj.Ax, x_grid, obj.Func(x_grid), 'k-', 'LineWidth', 2, 'DisplayName', 'f(x)');
